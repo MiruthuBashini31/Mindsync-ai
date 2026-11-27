@@ -1,0 +1,43 @@
+{
+  "embedder_backend": "tfidf",
+  "n_train": 480,
+  "n_test": 120,
+  "quality_mae": 8.726842838259985,
+  "quality_r2": 0.7280048036579454,
+  "risk_accuracy": 0.7916666666666666,
+  "risk_macro_f1": 0.7603673584981996,
+  "top_quality_features": [
+    [
+      "log_words",
+      0.39372919935200074
+    ],
+    [
+      "unique_word_ratio",
+      0.12199516522510633
+    ],
+    [
+      "vague_density",
+      0.0578688274141194
+    ],
+    [
+      "section_balance",
+      0.051211774332833394
+    ],
+    [
+      "year_mentions",
+      0.01422049193205824
+    ],
+    [
+      "risk_term_density",
+      0.005002772659520826
+    ],
+    [
+      "avg_word_len",
+      0.003363658929904789
+    ],
+    [
+      "avg_sentence_len",
+      0.0028624322223309534
+    ]
+  ]
+}

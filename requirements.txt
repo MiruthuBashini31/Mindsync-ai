@@ -1,11 +1,15 @@
-fastapi
-uvicorn[standard]
-python-multipart
-transformers
-torch
-deepface
-pillow
-numpy
-librosa
-scikit-learn
-joblib
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+joblib>=1.3
+# NLP / transformers (optional: falls back to TF-IDF if unavailable)
+sentence-transformers>=2.7
+torch>=2.2
+transformers>=4.40
+# serving
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pypdf>=4.0
+streamlit>=1.33
+pytest>=8.0

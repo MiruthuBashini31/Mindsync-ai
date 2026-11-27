@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+# Trained artefacts are regenerated with `python train.py`.
+# Remove the next line if you want to commit the trained models.
+models/*.joblib
+data/dprs.csv
